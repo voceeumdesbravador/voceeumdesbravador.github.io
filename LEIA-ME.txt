@@ -1,0 +1,10 @@
+MACACADA GAMES - VERSÃO PÚBLICA
+
+Para colocar no ar:
+1) Crie um projeto NOVO no Supabase (não use o do clube).
+2) No Supabase > SQL Editor, rode primeiro o arquivo supabase-login-publico.sql e depois o supabase-admin.sql.
+3) Abra o config.js e cole o endereço (url) e a chave "publishable" do projeto novo.
+4) Crie um repositório novo no GitHub (por exemplo macacada-games), envie TODOS os arquivos desta pasta e ligue o GitHub Pages.
+5) Para ser administrador: crie sua conta dentro do jogo e depois, no SQL Editor, rode: update public.contas set admin = true where apelido_lower = 'seuapelido';  (troque seuapelido, tudo minúsculo).
+
+Enquanto o config.js estiver vazio, tudo funciona, só sem login e sem ranking online.
